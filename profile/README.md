@@ -13,11 +13,9 @@
 
 <br />
 
-<video src="https://github.com/user-attachments/assets/skip-demo.mp4" controls muted width="100%"></video>
+<video src="https://github.com/user-attachments/assets/ecaaa507-48f8-46d0-9f3b-6822ae12f814" controls muted width="100%"></video>
 
 <h2>제안 발표를 연습하는 이유</h2>
-
-
 
 <p>PM이 제안서에서 확인한 내용도 발표자가 시간에 쫓기면 빠뜨릴 수 있다. 한 회차를 돌아볼 때 팀에는 세 가지 질문이 남는다.</p>
 <ul>
