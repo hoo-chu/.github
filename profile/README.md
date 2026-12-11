@@ -92,29 +92,29 @@ flowchart LR
   <tr>
     <td colspan="2" width="33%" align="center" valign="top">
       <a href="https://github.com/stellacustodis"><img src="https://github.com/stellacustodis.png?size=160" width="72" height="72" alt="이지석 GitHub 프로필 사진" /></a><br />
-      <strong>이지석</strong><br /><sub>AI</sub><br /><br />
+      <strong>이지석</strong><br /><sub>AI</sub><br />
       <a href="https://github.com/stellacustodis"><sub>@stellacustodis</sub></a>
     </td>
     <td colspan="2" width="33%" align="center" valign="top">
       <a href="https://github.com/gncnWkd"><img src="https://github.com/gncnWkd.png?size=160" width="72" height="72" alt="전현찬 GitHub 프로필 사진" /></a><br />
-      <strong>전현찬</strong><br /><sub>BE</sub><br /><br />
+      <strong>전현찬</strong><br /><sub>BE</sub><br />
       <a href="https://github.com/gncnWkd"><sub>@gncnWkd</sub></a>
     </td>
     <td colspan="2" width="33%" align="center" valign="top">
       <a href="https://github.com/Seonjeongg"><img src="https://github.com/Seonjeongg.png?size=160" width="72" height="72" alt="김선정 GitHub 프로필 사진" /></a><br />
-      <strong>김선정</strong><br /><sub>INFRA</sub><br /><br />
+      <strong>김선정</strong><br /><sub>INFRA</sub><br />
       <a href="https://github.com/Seonjeongg"><sub>@Seonjeongg</sub></a>
     </td>
   </tr>
   <tr>
     <td colspan="3" width="50%" align="center" valign="top">
       <a href="https://github.com/GwangWon91"><img src="https://github.com/GwangWon91.png?size=160" width="72" height="72" alt="최광원 GitHub 프로필 사진" /></a><br />
-      <strong>최광원</strong><br /><sub>PM</sub><br /><br />
+      <strong>최광원</strong><br /><sub>PM</sub><br />
       <a href="https://github.com/GwangWon91"><sub>@GwangWon91</sub></a>
     </td>
     <td colspan="3" width="50%" align="center" valign="top">
       <a href="https://github.com/Baek-sohyeon"><img src="https://github.com/Baek-sohyeon.png?size=160" width="72" height="72" alt="백소현 GitHub 프로필 사진" /></a><br />
-      <strong>백소현</strong><br /><sub>프로덕트</sub><br /><br />
+      <strong>백소현</strong><br /><sub>프로덕트</sub><br />
       <a href="https://github.com/Baek-sohyeon"><sub>@Baek-sohyeon</sub></a>
     </td>
   </tr>
